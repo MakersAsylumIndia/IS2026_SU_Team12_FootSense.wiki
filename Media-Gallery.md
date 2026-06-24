@@ -1,8 +1,7 @@
 ## 📸 Images
 
-> _Upload at least 2–3 images of your working prototype in this Page._
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/e29c9fdb-9c03-4785-ab1d-63299b4caa94" />
 
----
 
 ## 🎥 Videos
 
