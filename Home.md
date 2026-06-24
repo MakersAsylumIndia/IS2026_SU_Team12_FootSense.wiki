@@ -1,53 +1,21 @@
-# 📘 IS Project Documentation Template
+# 📘 FootSense - Smart Shoe Insole Project Documentation
 
-Welcome! This template will help you document your project clearly and effectively for review, collaboration, and open sharing.
-
-Please follow the structure below step-by-step and update each section with your project details.
-All your documentation should be updated in this GitHub repo itself
+Many people develop uneven or inefficient walking patterns over time without realizing it — small issues in pressure distribution, balance, or gait that go unnoticed until they cause discomfort, injury, or reduced physical performance. There's currently no easy, everyday way for someone to actually see how they walk and catch these problems early.
 
 ---
-# READ THIS FIRST
+# Proposed Solution
 
-# 📘 Welcome to the IS Project Documentation Template!
-
-Hey there! 👋
-
-This repository is your home for documenting your **Innovation School Project** and starting your **maker portfolio**.  
-You’ll be using the **GitHub Wiki** to update all your project details in a structured format.
+FootSense is a smart insole system that continuously monitors how weight is distributed across the foot and how each step is taken. Pressure sensors (FSRs) embedded in a gel insole, paired with a motion sensor (IMU) in a compact external module, capture real-time gait and balance data. This data is sent wirelessly to a mobile device, where it's analyzed and turned into clear, actionable insights — like incorrect steps per 1000, pressure imbalance, and impact patterns — helping users improve posture, prevent injury, and refine their movement over time.
 
 ---
 
-## 🧠 What to Do First
+## Additional Details
 
-Start by writing a **brief introduction** to your project in the [Project Details Wiki Page](Project-Details)
+System components: Gel insole with embedded FSR pressure sensors, an external module (ESP32 + MPU6050 IMU) for processing and motion sensing, and a mobile app for visualization and analysis.
+3D printed parts: Custom enclosure for the electronics, an insole sensor support layer, a wire routing channel, and a protective sensor layer — all designed for durability and comfort.
+Optional feedback: Vibration motor for real-time alerts when an unsafe gait pattern is detected.
+Use cases: Injury prevention and recovery, posture correction, and athletic training/performance insights.
 
-🔹 Title of your Project  
-🔹 What problem are you solving?  
-🔹 What’s your proposed solution?  
-🔹 Any additional details you may wish to add.  
-🔹 TLDR; - A short description of you project in 140 characters.  
-
-These details help others quickly understand what your project is about.
-
-Click on Project Details in the Side Bar, and then the EDIT button at the top right (next to the green NEW PAGE button). You can make the edits directly from within your browser.
-
----
-
-## 🛠 Where to Document Everything Else
-
-We’ve already created a standard set of **Wiki pages** for your project in this repository — you just need to **update them with your project information**.
-
-Each section is ready with headings like:
-
-* Home
-* Project Details
-* Bill of Materials
-* Circuit & CAD Files
-* SDG Goals Associated
-* Media Gallery
-* License
-
-Please **do not delete or change the headings** — just replace the content under each.
 
 ---
 
