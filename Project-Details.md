@@ -1,4 +1,6 @@
-##Problem Statement
+# FootSense Details
+
+## Problem Statement
 
 Foot health problems — including flat feet, fallen arches, uneven weight distribution, and diabetic pressure ulcers — are common but frequently go unnoticed until they cause pain, mobility issues, or serious medical complications. This is especially critical for diabetic patients, for whom unnoticed pressure points can develop into ulcers that are slow to heal and prone to infection.
 
