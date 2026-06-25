@@ -9,7 +9,7 @@
 <img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/d14b81bd-7dfe-404b-b93b-48b9bc4c0887" />
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/51296a34-f9ec-4d8b-a9ed-27810db17e0f" />
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/604be801-6683-4df0-835f-8da5ff957126" />
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/0b67bb6e-93cd-4487-a66d-36664f7ac07d" />
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/0b67bb6e-93cd-4487-a66d-36664f7ac07d" />
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d645ea02-52ea-4835-af5e-256135382561" />
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/88b6b3f5-4c83-4705-abf8-d81443f2ce59" />
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a78307e1-d9df-4b5f-9bb7-42aeb8b7bdc1" />
