@@ -24,10 +24,5 @@ We also worked on testing the load cell by placing books of known weight on it t
 
 <img width="1269" height="952" alt="image" src="https://github.com/user-attachments/assets/05b72104-5f31-4140-a65f-f44dd11d03cc" />
 <img width="952" height="1269" alt="image" src="https://github.com/user-attachments/assets/878145b4-ef6d-4213-80c3-a834d64c4631" />
-<img width="1269" height="952" alt="image" src="https://github.com/user-attachments/assets/055c01f0-f066-4835-805a-883990a9f6e6" />
-<img width="952" height="1269" alt="image" src="https://github.com/user-attachments/assets/3c00fad7-4021-4471-81c2-50ac0a63047b" />
-<img width="952" height="1269" alt="image" src="https://github.com/user-attachments/assets/fe0a1f4c-1f5b-4215-a241-9a36892b4ff6" />
-<img width="952" height="1269" alt="image" src="https://github.com/user-attachments/assets/2a3bfdc6-21a3-4ce3-8074-74d3172de517" />
-<img width="1269" height="952" alt="image" src="https://github.com/user-attachments/assets/0a93d1f9-1c3c-4ad5-9ae9-983c8eea2f17" />
-<img width="952" height="1269" alt="image" src="https://github.com/user-attachments/assets/721b164d-63c5-43ed-9efd-e8b97fd74b7d" />
+
 
